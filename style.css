@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#f8f9fa,#eef2ff,to right);
+    color: #333;
+}
+
+nav.header{
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+nav a:hover{
+    color:#38bdf8
+}
+
+section{
+    padding: 25px;
+    margin: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+}
+
+.skills,.project-container{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card,.skills div{
+    padding: 15px;
+    border: none;
+    background:#2d89ef;
+    color: white;
+    border-radius: 8px;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    background:#10978c;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: red;
+}
+
+@media(max-width:600px){
+    .project-container,
+    .skills{
+        flex-direction: column;
+    }
+}
